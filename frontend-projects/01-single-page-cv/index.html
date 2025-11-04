@@ -6,54 +6,84 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Your Name - Junior Frontend Developer</title>
-    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+
+    <!-- SEO meta tags-->
+    <meta name="description" content="Single Page CV of Your Name, a Software Engineer">
+    <meta name="keywords" content="CV, Resume, Frontend Developer, Your Name">
+    <meta name="author" content="Your Name">
+
+    <!-- OpenGraph meta tags -->
+    <meta property="og:title" content="Your Name - Junior Frontend Developer">
+    <meta property="profile:first_name" content="Your" />
+    <meta property="profile:last_name" content="Name" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon"
+        href="https://raw.githubusercontent.com/morrisoc/roadmap.sh-projects/refs/heads/main/frontend-projects/favicon.ico">
 </head>
 
 <body>
-    <h1>Your Name</h1>
+    <header>
+        <h1>Your Name</h1>
 
-    <h2>Junior Frontend Developer</h2>
+        <h2>Junior Frontend Developer</h2>
 
-    123 Your Street
-    Your City, ST 12345
-    (123) 456-7890
-    no_reply@example.com
+        <address>
+            123 Your Street<br />
+            Your City, ST 12345<br />
+            <p><a href="tel:+11234567890">(123) 456-7890</a></p>
+            <p><a href="mailto:no_reply@example.com">no_reply@example.com</a></p>
+        </address>
+    </header>
 
-    <h2>Skills</h2>
+    <main>
+        <section class="skills">
+            <h3>Skills</h3>
+            <p>
+                HTML, CSS, JavaScript, Accessibility, Figma to Design, Responsive Web Design,
+                Technical Writing, Presentation
+            </p>
+        </section>
 
-    HTML, CSS, JavaScript, Accessibility, Figma to Design, Responsive Web Design, Technical Writing, Presentation
+        <section class="education">
+            <h3>Education</h3>
+            <h4>Schools Name, Location - Degree</h4>
+            Month 20xx to Month 20xx<br />
+            <p>
+                List of exciting things you did at university
+            </p>
+        </section>
 
-    <h2>Education</h2>
+        <section class="experience">
+            <h3>Experience</h3>
+            <h4>Company Name, Location - Job Title</h3>
+                Month 20xx to Month 20xx
 
-    <h3>Schools Name, Location - Degree</h3>
-    Month 20xx to Month 20xx
-    List of exciting things you did at university
+                <ul>
+                    <li>List of achievements</li>
+                    <li>List of achievements</li>
+                    <li>List of achievements</li>
+                </ul>
 
-    <h2>Experience</h2>
+                Skills: List of skills used or gained at this Company
 
-    <h3>Company Name, Location - Job Title</h3>
-    Month 20xx to Month 20xx
+                <h4>Company Name, Location - Job Title</h2>
+                    Month 20xx to Month 20xx
 
-    <ul>
-        <li>List of achievements</li>
-        <li>List of achievements</li>
-        <li>List of achievements</li>
-    </ul>
+                    <ul>
+                        <li>List of achievements</li>
+                        <li>List of achievements</li>
+                        <li>List of achievements</li>
+                    </ul>
+        </section>
 
-    Skills: List of skills used or gained at this Company
-
-    <h2>Company Name, Location - Job Title</h2>
-    Month 20xx to Month 20xx
-
-    <ul>
-        <li>List of achievements</li>
-        <li>List of achievements</li>
-        <li>List of achievements</li>
-    </ul>
-
-    <h2>Across the Internet</h2>
-
-    Add your LinkedIn, GitHub profile links.
+        <section class="internet">
+            <h2>Across the Internet</h2>
+            <p>
+                Add your LinkedIn, GitHub profile links.
+            </p>
+        </section>
+    </main>
 </body>
 
 </html>
